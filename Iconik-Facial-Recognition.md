@@ -20,7 +20,10 @@ Run the following command:
 aws rekognition create-collection --collection-id "iconik-collection"\
 
 Step 3
+
 Create the Lambda functions with the python scripts in this repo
+
+
 
 
 
