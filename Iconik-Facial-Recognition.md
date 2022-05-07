@@ -13,7 +13,8 @@ Create the Face Collection using the AWS CLI (can be done with the cloud console
 
 ![image](https://user-images.githubusercontent.com/104440785/167251663-ecbf4613-7c92-4829-a737-73f704febd00.png)
 
-Run the following command: 
+Run the following command:
+
 aws rekognition create-collection --collection-id "iconik-collection"\
 
 Step 3
