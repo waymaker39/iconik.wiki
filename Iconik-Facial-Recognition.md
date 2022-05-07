@@ -10,6 +10,10 @@ Create an AWS Account in any region (the free-tier credit is more than enough fo
 
 Step 2
 Create the Face Collection using the AWS CLI (can be done with the cloud console) - I could have really created this in the python
+
 ![image](https://user-images.githubusercontent.com/104440785/167251663-ecbf4613-7c92-4829-a737-73f704febd00.png)
+
+Run the following command: aws rekognition create-collection --collection-id "iconik-collection"\
+
 
 
