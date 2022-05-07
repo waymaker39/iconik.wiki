@@ -6,9 +6,11 @@ The following services are required:
 - Iconik (can be a trial account)
 
 Step 1
+
 Create an AWS Account in any region (the free-tier credit is more than enough for testing).
 
 Step 2
+
 Create the Face Collection using the AWS CLI (can be done with the cloud console)
 
 ![image](https://user-images.githubusercontent.com/104440785/167251663-ecbf4613-7c92-4829-a737-73f704febd00.png)
